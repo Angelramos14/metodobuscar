@@ -1,0 +1,10 @@
+C:\Users\Estudiante\Desktop\MetodoBuscar\BuscarProducto\bin\Debug\BuscarProducto.exe.config
+C:\Users\Estudiante\Desktop\MetodoBuscar\BuscarProducto\bin\Debug\BuscarProducto.exe
+C:\Users\Estudiante\Desktop\MetodoBuscar\BuscarProducto\bin\Debug\BuscarProducto.pdb
+C:\Users\Estudiante\Desktop\MetodoBuscar\BuscarProducto\obj\Debug\BuscarProducto.csproj.AssemblyReference.cache
+C:\Users\Estudiante\Desktop\MetodoBuscar\BuscarProducto\obj\Debug\BuscarProducto.frmBuscar.resources
+C:\Users\Estudiante\Desktop\MetodoBuscar\BuscarProducto\obj\Debug\BuscarProducto.Properties.Resources.resources
+C:\Users\Estudiante\Desktop\MetodoBuscar\BuscarProducto\obj\Debug\BuscarProducto.csproj.GenerateResource.cache
+C:\Users\Estudiante\Desktop\MetodoBuscar\BuscarProducto\obj\Debug\BuscarProducto.csproj.CoreCompileInputs.cache
+C:\Users\Estudiante\Desktop\MetodoBuscar\BuscarProducto\obj\Debug\BuscarProducto.exe
+C:\Users\Estudiante\Desktop\MetodoBuscar\BuscarProducto\obj\Debug\BuscarProducto.pdb
